@@ -55,21 +55,21 @@ var lyr_Peligronieveventeada_2 = new ol.layer.Image({
             imageExtent: [-133908.073809, 5228671.936464, 93989.753013, 5319585.631461]
         })
     });
-var lyr_Espesorestimado16diciembre_3 = new ol.layer.Image({
+var lyr_Espesorestimado18diciembre_3 = new ol.layer.Image({
         opacity: 1,
         
-    title: 'Espesor estimado 16 diciembre<br />\
-    <img src="styles/legend/Espesorestimado16diciembre_3_0.png" /> 0<br />\
-    <img src="styles/legend/Espesorestimado16diciembre_3_1.png" /> 0 - 5 cm.<br />\
-    <img src="styles/legend/Espesorestimado16diciembre_3_2.png" /> 5 - 10 cm.<br />\
-    <img src="styles/legend/Espesorestimado16diciembre_3_3.png" /> 10 - 20 cm.<br />\
-    <img src="styles/legend/Espesorestimado16diciembre_3_4.png" /> 20 - 40 cm.<br />\
-    <img src="styles/legend/Espesorestimado16diciembre_3_5.png" /> 40 - 60 cm.<br />\
-    <img src="styles/legend/Espesorestimado16diciembre_3_6.png" /> > 70 cm.<br />' ,
+    title: 'Espesor estimado 18 diciembre<br />\
+    <img src="styles/legend/Espesorestimado18diciembre_3_0.png" /> 0<br />\
+    <img src="styles/legend/Espesorestimado18diciembre_3_1.png" /> 0 - 5 cm.<br />\
+    <img src="styles/legend/Espesorestimado18diciembre_3_2.png" /> 5 - 10 cm.<br />\
+    <img src="styles/legend/Espesorestimado18diciembre_3_3.png" /> 10 - 20 cm.<br />\
+    <img src="styles/legend/Espesorestimado18diciembre_3_4.png" /> 20 - 40 cm.<br />\
+    <img src="styles/legend/Espesorestimado18diciembre_3_5.png" /> 40 - 60 cm.<br />\
+    <img src="styles/legend/Espesorestimado18diciembre_3_6.png" /> > 60 cm.<br />' ,
         
         
         source: new ol.source.ImageStatic({
-            url: "./layers/Espesorestimado16diciembre_3.png",
+            url: "./layers/Espesorestimado18diciembre_3.png",
             attributions: ' ',
             projection: 'EPSG:3857',
             alwaysInRange: true,
@@ -125,13 +125,13 @@ var lyr_Estaciones_SAIH_6 = new ol.layer.Vector({
                 interactive: true,
                 title: '<img src="styles/legend/Estaciones_SAIH_6.png" /> Estaciones_SAIH'
             });
-var group_BPA16diciembre = new ol.layer.Group({
+var group_BPA18diciembre = new ol.layer.Group({
                                 layers: [lyr_Peligronieveventeada_2,],
                                 fold: 'close',
-                                title: 'BPA 16 diciembre'});
+                                title: 'BPA 18 diciembre'});
 
-lyr_MapasrasterdelIGN_0.setVisible(true);lyr_Pendiente_1.setVisible(true);lyr_Peligronieveventeada_2.setVisible(true);lyr_Espesorestimado16diciembre_3.setVisible(true);lyr_Nivmetros_4.setVisible(true);lyr_WebCamsPirineos_5.setVisible(true);lyr_Estaciones_SAIH_6.setVisible(true);
-var layersList = [lyr_MapasrasterdelIGN_0,lyr_Pendiente_1,group_BPA16diciembre,lyr_Espesorestimado16diciembre_3,lyr_Nivmetros_4,lyr_WebCamsPirineos_5,lyr_Estaciones_SAIH_6];
+lyr_MapasrasterdelIGN_0.setVisible(true);lyr_Pendiente_1.setVisible(true);lyr_Peligronieveventeada_2.setVisible(true);lyr_Espesorestimado18diciembre_3.setVisible(true);lyr_Nivmetros_4.setVisible(true);lyr_WebCamsPirineos_5.setVisible(true);lyr_Estaciones_SAIH_6.setVisible(true);
+var layersList = [lyr_MapasrasterdelIGN_0,lyr_Pendiente_1,group_BPA18diciembre,lyr_Espesorestimado18diciembre_3,lyr_Nivmetros_4,lyr_WebCamsPirineos_5,lyr_Estaciones_SAIH_6];
 lyr_Nivmetros_4.set('fieldAliases', {'fid': 'fid', 'nombre': 'nombre', 'tipo': 'tipo', 'coordenada x': 'coordenada x', 'coordenada y': 'coordenada y', 'espesor': 'espesor', 'fecha': 'fecha', 'Altura': 'Altura', 'espesor teórico': 'espesor teórico', 'residuo': 'residuo', });
 lyr_WebCamsPirineos_5.set('fieldAliases', {'fid': 'fid', 'Nombre': 'Nombre', 'Altitud': 'Altitud', 'Url_imagen': 'Url_imagen', });
 lyr_Estaciones_SAIH_6.set('fieldAliases', {'fid': 'fid', 'Nombre': 'Nombre', 'Z_est': 'Z_est', 'P_24h': 'P_24h', 'Activa': 'Activa', 'Evento precipitación (l/m2)': 'Evento precipitación (l/m2)', });
