@@ -80,13 +80,13 @@ var lyr_Espesorestimado21diciembre_4 = new ol.layer.Image({
         
     title: 'Espesor estimado 21 diciembre<br />\
     <img src="styles/legend/Espesorestimado21diciembre_4_0.png" /> 0<br />\
-    <img src="styles/legend/Espesorestimado21diciembre_4_1.png" /> 0 - 5cm.<br />\
-    <img src="styles/legend/Espesorestimado21diciembre_4_2.png" /> 5 - 10 cm.<br />\
-    <img src="styles/legend/Espesorestimado21diciembre_4_3.png" /> 10 - 20 cm.<br />\
-    <img src="styles/legend/Espesorestimado21diciembre_4_4.png" /> 20 - 40 cm.<br />\
-    <img src="styles/legend/Espesorestimado21diciembre_4_5.png" /> 40 - 70 cm.<br />\
-    <img src="styles/legend/Espesorestimado21diciembre_4_6.png" /> 70 - 100 cm.<br />\
-    <img src="styles/legend/Espesorestimado21diciembre_4_7.png" /> > 100<br />' ,
+    <img src="styles/legend/Espesorestimado21diciembre_4_1.png" /> 0- 10 cm.<br />\
+    <img src="styles/legend/Espesorestimado21diciembre_4_2.png" /> 10 - 20 cm.<br />\
+    <img src="styles/legend/Espesorestimado21diciembre_4_3.png" /> 20 - 40 cm.<br />\
+    <img src="styles/legend/Espesorestimado21diciembre_4_4.png" /> 40 - 60 cm.<br />\
+    <img src="styles/legend/Espesorestimado21diciembre_4_5.png" /> 60 - 80 cm.<br />\
+    <img src="styles/legend/Espesorestimado21diciembre_4_6.png" /> 80 - 100 cm.<br />\
+    <img src="styles/legend/Espesorestimado21diciembre_4_7.png" /> > 100 cm.<br />' ,
         
         
         source: new ol.source.ImageStatic({
